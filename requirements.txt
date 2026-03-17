@@ -1,0 +1,10 @@
+# Local grammar models only (CoEdIT, mT5, T5-base; downloaded via Hugging Face)
+torch>=2.0.0
+transformers>=4.30.0
+# Optional: for 8-bit/4-bit quantization (Experimental settings; CUDA only)
+# pip install bitsandbytes
+# Optional: for semantic diff (word alignment via GloVe + Hirschberg); fallback is difflib
+# pip install string2string
+# For global Ctrl+T language insert (Windows)
+keyboard>=0.13.5
+pyperclip>=1.8.2

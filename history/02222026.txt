@@ -1,0 +1,558 @@
+[2026-02-22 04:25:40]
+C:/rp-grammar-overlay
+---
+[2026-02-22 05:06:15]
+C:/rp-grammar-overlay - Copy/venv
+---
+[2026-02-22 13:49:57]
+он примерно так и будет, просто любой оверлей (почти) по задумке и работает как информация чисто, без функционала чтобы геймплею не мешать
+---
+[2026-02-22 13:51:53]
+I was driving to work this morning when suddenly my car start making strange noise and I don’t know what it mean.
+After we finish the meeting, my manager tell that we should reconsider the whole project because results was not satisfying enough.
+I thought that he already send the documents yesterday, but later I realize he completely forget about it.
+While I was waiting in the line at the store, a man behind me start complaining that cashier working too slowly.
+She said she will call me back after she arrive home, but until now I didn’t received any message from her.
+Even though I try to explain the situation several times, they still don’t understand why this decision was necessary.
+When we was younger, we spend almost every weekend outside, but now everyone busy with their own problems.
+I didn’t expected that moving to another city would be so stressful and require so much time to adapt.
+He was looking at me like he know something important that nobody else in the room was aware about.
+If I would knew how complicated this task will become, I probably never agree to take responsibility for it.
+We planned to leave early in the morning, but because nobody set the alarm properly we waking up too late.
+The movie was much more longer than I thought, and by the time it finished I already feeling exhausted.
+She was trying to convince me that everything under control, although it was obvious that situation getting worse.
+I don’t remember exactly where I put my wallet, but I sure that I had it with me earlier today.
+After he explain the rules again, I finally begin understanding what I was supposed to do from the start.
+They told that the system will automatically update itself, but instead it stop working completely after restart.
+I was thinking about changing my job for long time, yet every time I try make decision something stopping me.
+When the rain started suddenly, people run inside the building even if some of them didn’t finished their conversations.
+She ask me whether I ever been in another country before, and I answered that I never travel abroad.
+Although we carefully prepared for the presentation, several unexpected problems appear which make us look unprofessional.
+---
+[2026-02-22 14:22:45]
+https://huggingface.co/pszemraj/flan-t5-large-grammar-synthesis
+---
+[2026-02-22 14:25:23]
+Yesterday I go to shop and buy some food but cashier give me wrong change.
+---
+[2026-02-22 14:25:55]
+Yesterday I go to shop and buy some food but cashier give me wrong change.
+I wake up late today so I rushing to work without eat breakfast.
+My friend tell me that he coming later but I still waiting him.
+I forget take my keys and now I can’t open the door.
+We was talking about this yesterday but nobody remember what we decide.
+I try call you many times but your phone was not answering.
+She don’t like when people speaking loud in public places.
+I didn’t knew that this store already close at night.
+He say he will help me but then he just leave without explanation.
+I looking for this place almost one hour before I finally find it.
+We go outside because weather was becoming more better.
+I think this movie more interesting than the one we watch before.
+They was driving too fast and almost crash into another car.
+I start learning English two years ago and still making many mistakes.
+I was very tired so I fall asleep while watching TV.
+He ask me where I live and how long I stay in this city.
+I never been in this restaurant before but food looks good.
+She was stand near window and watching people on the street.
+I don’t understand why he angry with me for this small thing.
+We planning go to trip next week if weather will be good.
+---
+[2026-02-22 14:28:01]
+Yesterday I go to shop and buy some food but cashier give me wrong change.
+I wake up late today so I rushing to work without eat breakfast.
+My friend tell me that he coming later but I still waiting him.
+I forget take my keys and now I can’t open the door.
+We was talking about this yesterday but nobody remember what we decide.
+I try call you many times but your phone was not answering.
+She don’t like when people speaking loud in public places.
+I didn’t knew that this store already close at night.
+He say he will help me but then he just leave without explanation.
+I looking for this place almost one hour before I finally find it.
+We go outside because weather was becoming more better.
+I think this movie more interesting than the one we watch before.
+They was driving too fast and almost crash into another car.
+I start learning English two years ago and still making many mistakes.
+I was very tired so I fall asleep while watching TV.
+He ask me where I live and how long I stay in this city.
+I never been in this restaurant before but food looks good.
+She was stand near window and watching people on the street.
+I don’t understand why he angry with me for this small thing.
+We planning go to trip next week if weather will be good.
+---
+[2026-02-22 14:31:25]
+C:/rp-grammar-overlay/770+250.txt
+C:/rp-grammar-overlay/3000+250.txt
+---
+[2026-02-22 14:56:27]
+C:/rp-grammar-overlay/770+250.txt
+C:/rp-grammar-overlay/3000+250.txt
+---
+[2026-02-22 15:05:04]
+C:/rp-grammar-overlay/770+250.txt
+C:/rp-grammar-overlay/3000+250.txt
+---
+[2026-02-22 15:05:53]
+C:/rp-grammar-overlay/770+250.txt
+C:/rp-grammar-overlay/3000+250.txt
+---
+[2026-02-22 15:10:34]
+770+800
+---
+[2026-02-22 15:10:40]
+C:/rp-grammar-overlay/770+800.txt
+C:/rp-grammar-overlay/770+800+250.txt
+---
+[2026-02-22 15:16:55]
+C:/rp-grammar-overlay/770+250 v2.txt
+---
+[2026-02-22 15:32:46]
+3) ждем когда поработает второе поколение (если включено), показываем diff между ним и оригиналом
+---
+[2026-02-22 15:38:03]
+3) ждем когда поработает второе поколение (если включено), показываем diff между ним и оригиналом
+---
+[2026-02-22 15:38:05]
+Although we carefully prepared for the presentation, several unexpected problems appear which make us look unprofessional.
+---
+[2026-02-22 15:38:19]
+She ask me whether I ever been in another country before, and I answered that I never travel abroad.
+---
+[2026-02-22 15:44:31]
+She ask me whether I ever been in another country before, and I answered that I never travel abroad.
+---
+[2026-02-22 16:04:44]
+Although we carefully prepared for the presentation, several unexpected problems appear which make us look unprofessional.
+---
+[2026-02-22 16:17:09]
+string2string (Stanford NLP)
+---
+[2026-02-22 16:17:24]
+Although we carefully prepared for the presentation, several unexpected problems appear which make us look unprofessional.
+---
+[2026-02-22 16:21:54]
+Although we carefully prepared for the presentation, several unexpected problems appear which make us look unprofessional.
+---
+[2026-02-22 16:24:10]
+She was trying to convince me that everything under control, although it was obvious that situation getting worse.
+---
+[2026-02-22 16:24:39]
+I looking for this place almost one hour before I finally find it.
+---
+[2026-02-22 16:36:13]
+.",
+---
+[2026-02-22 16:36:47]
+I looking for this place almost one hour before I finally find it.
+---
+[2026-02-22 16:37:40]
+.
+---
+[2026-02-22 16:38:06]
+.
+---
+[2026-02-22 16:38:16]
+I looking for this place almost one hour before I finally find it
+---
+[2026-02-22 16:39:23]
+Yesterday I go to meeting with my manager where we discuss about new project, but I was not understand clearly what he expect from me and later I realize that I forget bring important documents which make situation more complicated for everyone.
+---
+[2026-02-22 16:41:02]
+Yesterday I go to meeting with my manager where we discuss about new project, but I was not understand clearly what he expect from me and later I realize that I forget bring important documents which make situation more complicated for everyone.
+---
+[2026-02-22 16:46:40]
+She ask me whether I ever been in another country before, and I answered that I never travel abroad.
+---
+[2026-02-22 16:48:40]
+She asked me if I had ever been to another country before, and I answered that I had never traveled abroad.
+---
+[2026-02-22 16:53:29]
+I looking for this place almost one hour before I finally find it.
+---
+[2026-02-22 17:08:05]
+I looking for this place almost one hour before I finally find it.
+---
+[2026-02-22 17:13:05]
+I looking for this place almost one hour before I finally find it.
+---
+[2026-02-22 17:18:19]
+Although we carefully prepared for the presentation, several unexpected problems appear which make us look unprofessional
+---
+[2026-02-22 17:18:40]
+She ask me whether I ever been in another country before, and I answered that I never travel abroad.
+---
+[2026-02-22 17:22:46]
+/me looks around confused and don’t understand what happening
+
+/me takes phone from pocket and start typing fast message
+
+/me sighs quietly and shake his head little bit
+
+/me opens the door slowly and look inside the room
+
+/me scratches his neck like he trying remember something
+
+/me nods and say that everything is fine now
+
+/me crosses arms and waits for answer impatiently
+
+/me glances at watch and realize he late again
+
+/me steps back because he feel uncomfortable here
+
+/me rubs eyes tiredly and try focus on conversation
+
+/me takes deep breath and prepares himself for explain
+
+/me looks at you like he know something important
+
+/me shrugs shoulders and doesn’t cares too much
+
+/me checks pockets searching for keys but finds nothing
+
+/me leans against wall and watches people passing nearby
+
+/me smiles slightly although he feeling nervous inside
+
+/me adjusts jacket and looks around carefully for anyone
+
+/me waves hand trying get your attention from distance
+
+/me tilts head confused and ask what you mean exactly
+
+/me sits down slowly and starts looking on his phone
+---
+[2026-02-22 17:23:16]
+/me checks pockets searching for keys but finds nothing
+---
+[2026-02-22 17:23:22]
+/me looks around
+---
+[2026-02-22 17:23:28]
+/me shrugs
+---
+[2026-02-22 17:24:57]
+"*/me looks around confused and don’t understand what happening*",
+"*/me takes phone from pocket and start typing fast message*",
+"*/me sighs quietly and shake his head little bit*",
+"*/me opens the door slowly and look inside the room*",
+"*/me scratches his neck like he trying remember something*",
+"*/me nods and say that everything is fine now*",
+"*/me crosses arms and waits for answer impatiently*",
+"*/me glances at watch and realize he late again*",
+"*/me steps back because he feel uncomfortable here*",
+"*/me rubs eyes tiredly and try focus on conversation*",
+"*/me takes deep breath and prepares himself for explain*",
+"*/me looks at you like he know something important*",
+"*/me shrugs shoulders and doesn’t cares too much*",
+"*/me checks pockets searching for keys but finds nothing*",
+"*/me leans against wall and watches people passing nearby*",
+"*/me smiles slightly although he feeling nervous inside*",
+"*/me adjusts jacket and looks around carefully for anyone*",
+"*/me waves hand trying get your attention from distance*",
+"*/me tilts head confused and ask what you mean exactly*",
+"*/me sits down slowly and starts looking on his phone*",
+"*/me looks around the street carefully as if he tries understand why everything suddenly becomes so quiet around him*",
+"*/me takes notebook from his bag and starts writing something quickly like he afraid he will forget important detail*",
+"*/me scratches his chin while thinking about what you just said but still don’t fully understand the situation*",
+"*/me leans closer to you and lowers his voice because he doesn’t wants other people hearing this conversation*",
+"*/me checks his phone again hoping message finally arrives but screen still shows nothing new which makes him annoyed*",
+"*/me sighs deeply and explains the story again even though he already tell it several times before*",
+"*/me looks toward the building entrance like he expecting someone appear any moment now*",
+"*/me adjusts backpack on shoulder and waits silently while trying not looking suspicious to people nearby*",
+"*/me folds arms and watches the argument carefully as if he tries decide whose side he should support*",
+"*/me glances at the sky noticing clouds getting darker and wondering if rain will starts soon*",
+"*/me steps aside giving you more space while he continues observing everything happening around carefully*",
+"*/me takes small step forward and begins explaining plan although he not completely sure it will work*",
+"*/me looks surprised for a second before realizing he misunderstand what you actually meant earlier*",
+"*/me runs hand through his hair trying calm himself after situation becomes more stressful than expected*",
+"*/me checks the door handle again making sure it locked properly because he don’t trust the mechanism*",
+"*/me listens carefully to your words but still feels like something important is missing from explanation*",
+"*/me nods slowly pretending he understands while actually trying figure out what he should say next*",
+"*/me looks back over shoulder making sure nobody follows him before continuing walking forward*",
+"*/me stops near the corner and waits patiently hoping you will arrive before things gets worse*",
+"*/me exhales quietly and relaxes little after realizing problem was not as serious as he first thought*",
+---
+[2026-02-22 17:25:05]
+"/me looks around confused and don’t understand what happening",
+"/me takes phone from pocket and start typing fast message",
+"/me sighs quietly and shake his head little bit",
+"/me opens the door slowly and look inside the room",
+"/me scratches his neck like he trying remember something",
+"/me nods and say that everything is fine now",
+"/me crosses arms and waits for answer impatiently",
+"/me glances at watch and realize he late again",
+"/me steps back because he feel uncomfortable here",
+"/me rubs eyes tiredly and try focus on conversation",
+"/me takes deep breath and prepares himself for explain",
+"/me looks at you like he know something important",
+"/me shrugs shoulders and doesn’t cares too much",
+"/me checks pockets searching for keys but finds nothing",
+"/me leans against wall and watches people passing nearby",
+"/me smiles slightly although he feeling nervous inside",
+"/me adjusts jacket and looks around carefully for anyone",
+"/me waves hand trying get your attention from distance",
+"/me tilts head confused and ask what you mean exactly",
+"/me sits down slowly and starts looking on his phone",
+"/me looks around the street carefully as if he tries understand why everything suddenly becomes so quiet around him",
+"/me takes notebook from his bag and starts writing something quickly like he afraid he will forget important detail",
+"/me scratches his chin while thinking about what you just said but still don’t fully understand the situation",
+"/me leans closer to you and lowers his voice because he doesn’t wants other people hearing this conversation",
+"/me checks his phone again hoping message finally arrives but screen still shows nothing new which makes him annoyed",
+"/me sighs deeply and explains the story again even though he already tell it several times before",
+"/me looks toward the building entrance like he expecting someone appear any moment now",
+"/me adjusts backpack on shoulder and waits silently while trying not looking suspicious to people nearby",
+"/me folds arms and watches the argument carefully as if he tries decide whose side he should support",
+"/me glances at the sky noticing clouds getting darker and wondering if rain will starts soon",
+"/me steps aside giving you more space while he continues observing everything happening around carefully",
+"/me takes small step forward and begins explaining plan although he not completely sure it will work",
+"/me looks surprised for a second before realizing he misunderstand what you actually meant earlier",
+"/me runs hand through his hair trying calm himself after situation becomes more stressful than expected",
+"/me checks the door handle again making sure it locked properly because he don’t trust the mechanism",
+"/me listens carefully to your words but still feels like something important is missing from explanation",
+"/me nods slowly pretending he understands while actually trying figure out what he should say next",
+"/me looks back over shoulder making sure nobody follows him before continuing walking forward",
+"/me stops near the corner and waits patiently hoping you will arrive before things gets worse",
+"/me exhales quietly and relaxes little after realizing problem was not as serious as he first thought",
+---
+[2026-02-22 17:26:22]
+"/me looks around confused and don’t understand what happening",
+"/me takes phone from pocket and start typing fast message",
+"/me sighs quietly and shake his head little bit",
+"/me opens the door slowly and look inside the room",
+"/me scratches his neck like he trying remember something",
+"/me nods and say that everything is fine now",
+"/me crosses arms and waits for answer impatiently",
+"/me glances at watch and realize he late again",
+"/me steps back because he feel uncomfortable here",
+"/me rubs eyes tiredly and try focus on conversation",
+"/me takes deep breath and prepares himself for explain",
+"/me looks at you like he know something important",
+"/me shrugs shoulders and doesn’t cares too much",
+"/me checks pockets searching for keys but finds nothing",
+"/me leans against wall and watches people passing nearby",
+"/me smiles slightly although he feeling nervous inside",
+"/me adjusts jacket and looks around carefully for anyone",
+"/me waves hand trying get your attention from distance",
+"/me tilts head confused and ask what you mean exactly",
+"/me sits down slowly and starts looking on his phone",
+"/me looks around the street carefully as if he tries understand why everything suddenly becomes so quiet around him",
+"/me takes notebook from his bag and starts writing something quickly like he afraid he will forget important detail",
+"/me scratches his chin while thinking about what you just said but still don’t fully understand the situation",
+"/me leans closer to you and lowers his voice because he doesn’t wants other people hearing this conversation",
+"/me checks his phone again hoping message finally arrives but screen still shows nothing new which makes him annoyed",
+"/me sighs deeply and explains the story again even though he already tell it several times before",
+"/me looks toward the building entrance like he expecting someone appear any moment now",
+"/me adjusts backpack on shoulder and waits silently while trying not looking suspicious to people nearby",
+"/me folds arms and watches the argument carefully as if he tries decide whose side he should support",
+"/me glances at the sky noticing clouds getting darker and wondering if rain will starts soon",
+"/me steps aside giving you more space while he continues observing everything happening around carefully",
+"/me takes small step forward and begins explaining plan although he not completely sure it will work",
+"/me looks surprised for a second before realizing he misunderstand what you actually meant earlier",
+"/me runs hand through his hair trying calm himself after situation becomes more stressful than expected",
+"/me checks the door handle again making sure it locked properly because he don’t trust the mechanism",
+"/me listens carefully to your words but still feels like something important is missing from explanation",
+"/me nods slowly pretending he understands while actually trying figure out what he should say next",
+"/me looks back over shoulder making sure nobody follows him before continuing walking forward",
+"/me stops near the corner and waits patiently hoping you will arrive before things gets worse",
+"/me exhales quietly and relaxes little after realizing problem was not as serious as he first thought",
+---
+[2026-02-22 17:26:54]
+looks around the street carefully as if he tries understand why everything suddenly becomes so quiet around him
+---
+[2026-02-22 17:27:14]
+exhales quietly and relaxes little after realizing problem was not as serious as he first thought
+---
+[2026-02-22 17:28:45]
+checks his phone again hoping message finally arrives but screen still shows nothing new which makes him annoyed
+---
+[2026-02-22 17:29:23]
+it
+---
+[2026-02-22 17:29:27]
+checks his phone again hoping message finally arrives but screen still shows nothing new which makes him annoyed
+---
+[2026-02-22 17:31:43]
+C:/rp-grammar-overlay/grammar_benchmark_20260222_173045.txt
+---
+[2026-02-22 17:34:18]
+C:/rp-grammar-overlay/grammar_benchmark_20260222_173346.txt
+---
+[2026-02-22 17:35:04]
+C:/rp-grammar-overlay/grammar_benchmark_20260222_173346.txt
+---
+[2026-02-22 17:36:22]
+C:/rp-grammar-overlay/grammar_benchmark_20260222_173610.txt
+---
+[2026-02-22 17:38:14]
+C:/rp-grammar-overlay/grammar_benchmark_20260222_173610.txt
+---
+[2026-02-22 17:46:02]
+When the rain started suddenly, people run inside the building even if some of them didn't finished their conversations.
+---
+[2026-02-22 17:46:21]
+She ask me whether I ever been in another country before, and I answered that I never travel abroad.
+---
+[2026-02-22 17:47:50]
+They told that the system will automatically update itself, but instead it stop working completely after restart
+---
+[2026-02-22 17:48:18]
+The movie was much more longer than I thought, and by the time it finished I already feeling exhausted.
+---
+[2026-02-22 17:48:42]
+If I would knew how complicated this task will become, I probably never agree to take responsibility for it.
+---
+[2026-02-22 17:49:02]
+While I was waiting in the line at the store, a man behind me start complaining that cashier working too slowly.
+---
+[2026-02-22 17:49:22]
+I thought that he already send the documents yesterday, but later I realize he completely forget about it.
+---
+[2026-02-22 17:49:42]
+I was driving to work this morning when suddenly my car start making strange noise and I don't know what it mean.
+---
+[2026-02-22 18:05:44]
+None
+---
+[2026-02-22 18:05:56]
+She ask me whether I ever been in another country before, and I answered that I never travel abroad.
+---
+[2026-02-22 18:06:41]
+Uhh I hate when I need to go to the store...
+---
+[2026-02-22 18:10:12]
+Can't believe this.
+---
+[2026-02-22 18:26:56]
+Can't believe this shit.
+---
+[2026-02-22 18:34:55]
+What's this about?
+---
+[2026-02-22 19:07:30]
+py -m PyInstaller --onefile --windowed --name "GrammarOverlay" main.py
+---
+[2026-02-22 19:08:09]
+I was driving to work this morning when suddenly my car start making strange noise and I don't know what it mean.
+---
+[2026-02-22 19:08:21]
+asdasdasd
+---
+[2026-02-22 19:08:47]
+asdfafsdffgregdr
+---
+[2026-02-22 19:10:53]
+She ask me whether I ever been in another country before, and I answered that I never travel abroad.
+---
+[2026-02-22 19:33:54]
+Yesterday when I was going to meet my friend which I didn’t saw for long time, I suddenly realize that I forget bring the documents what he ask me prepare earlier, and while I trying to explain him situation he become angry because he thinking that I don’t taking this seriously even though I already told that I was working on it since few days and almost finish everything before something unexpected was happened.
+---
+[2026-02-22 19:34:14]
+Yesterday when I was going to meet my friend which I didn’t saw for long time, I suddenly realize that I forget bring the documents what he ask me prepare earlier, and while I trying to explain him situation he become angry because he thinking that I don’t taking this seriously even though I already told that I was working on it since few days and almost finish everything before something unexpected was happened.
+---
+[2026-02-22 19:35:54]
+Yesterday when I was going to meet my friend which I didn’t saw for long time, I suddenly realize that I forget bring the documents what he ask me prepare earlier, and while I trying to explain him situation he become angry because he thinking that I don’t taking this seriously even though I already told that I was working on it since few days and almost finish everything before something unexpected was happened
+---
+[2026-02-22 19:36:24]
+Yesterday when I was going to meet my friend which I didn’t saw for long time, I suddenly realize that I forget bring the documents what he ask me prepare earlier, and while I trying to explain him situation he become angry because he thinking that I don’t taking this seriously even though I already told that I was working on it since few days and almost finish everything before something unexpected was happened
+---
+[2026-02-22 19:39:15]
+10A: I looking for this place almost one hour before I finally find it.
+10B: I was looking for this place almost an hour before I finally found it.  [0.296s]
+10C: I was looking for this place for almost an hour before I finally found it.  [0.920s]
+---
+[2026-02-22 20:07:53]
+A court? What kind of court?
+---
+[2026-02-22 20:09:38]
+Okay-y, sure, let's go. It's like your job thing?
+---
+[2026-02-22 20:17:45]
+Now I want a shotgun, I saw some time ago one - the VR80, It's
+---
+[2026-02-22 20:18:34]
+Now I want a shotgun, I saw some time ago one - the VR80, It's like an AR-15, but shotgun.
+---
+[2026-02-22 20:27:17]
+No way they require a suit!
+---
+[2026-02-22 20:33:40]
+Hell yeah, but... I guess I have like 30 bucks? Maybe a little more.
+---
+[2026-02-22 20:37:22]
+/lto 631 Like what? I don't know that I want a used TV...
+---
+[2026-02-22 20:38:56]
+/l Eh? Well... maybe? You know I got a tablet for drawing, I don't know how to use these desktop things.
+---
+[2026-02-22 20:39:18]
+/l Yo this Cowboy
+---
+[2026-02-22 20:43:27]
+Naw, just tired. You know that Venik bought my mom's car? He bought it and only after this he tried
+---
+[2026-02-22 20:44:05]
+Naw, just tired. You know that Venik bought my mom's car? He bought it and only after this he tried to drive it. He said it feels like shit.
+---
+[2026-02-22 20:46:09]
+Huh? No, I just started a new project on Fiverr, they told me to make a short animation for some sort of ads. They pay shit, but at least they chose me instead of AI.
+---
+[2026-02-22 20:47:25]
+Yeah, me as well.
+---
+[2026-02-22 20:50:43]
+You know, I think the only place without some nasty rumors is a graveyard.
+---
+[2026-02-22 20:53:40]
+I'm allergic to alcohol, not cute thing, a bottle of beer gonna make me feel like I'm going to die.
+---
+[2026-02-22 20:55:14]
+Tried weed, but it's not my think, it's like a sleeping pills for me.
+---
+[2026-02-22 20:55:19]
+Tried weed, but it's not my thing, it's like a sleeping pills for me.
+---
+[2026-02-22 20:56:06]
+Nah, my friend got it for us when I was in school.
+---
+[2026-02-22 21:02:43]
+Woah, I don't think I'm ready to go to the jail right now!
+---
+[2026-02-22 21:04:08]
+(Russian): I'm fucked...
+---
+[2026-02-22 21:09:50]
+Redneck's weed is
+---
+[2026-02-22 21:12:10]
+You want me to say that I don't want to participate in the purchase of weed?
+---
+[2026-02-22 21:13:22]
+Damn, your lifestyle is a thing!
+---
+[2026-02-22 22:31:18]
+Hello, I would like to know how long it usually takes to review applications for mappers.
+---
+[2026-02-22 22:38:33]
+-364.9,-1493.9
+---
+[2026-02-22 22:38:34]
+-374.1,-1480.3
+---
+[2026-02-22 22:38:44]
+-390.9,-1753.3
+---
+[2026-02-22 22:38:44]
+-422.9,-1665.9
+---
+[2026-02-22 22:38:50]
+-445.7,-1297.8
+---
+[2026-02-22 22:39:04]
+-371.0,-1481.8
+---
+[2026-02-22 22:40:43]
+148.8,-420.1
+---
+[2026-02-22 22:57:04]
+coughs slightly, turns her back to Phoebe, takes out an inhaler and uses it.
+---

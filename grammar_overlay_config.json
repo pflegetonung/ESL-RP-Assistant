@@ -1,0 +1,20 @@
+{
+  "main_x": 1260,
+  "main_y": 165,
+  "main_w": 451,
+  "main_h": 688,
+  "backend": "t5-base-grammar",
+  "fast_mode": false,
+  "max_speed": true,
+  "block_locked": true,
+  "pipeline_second_backend": "CoEdIT-large",
+  "pipeline_third_backend": "",
+  "save_history": true,
+  "quantization": "none",
+  "restrict_to_gta5_window": false,
+  "rp_language": "(Russian): ",
+  "overlay_x": 10,
+  "overlay_y": 582,
+  "overlay_w": 495,
+  "overlay_h": 281
+}
